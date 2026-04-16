@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+  <title>Booking Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" style="">
+  <h2>Login</h2>
+  <input id="email" placeholder="email" />
+  <input id="password" type="password" placeholder="password" />
+  <button id="loginBtn">Login</button>
+  <h3>Register</h3>
+  <input id="regEmail" placeholder="email" />
+  <input id="regPassword" type="password" placeholder="password" />
+  <button id="registerBtn">Register</button>
+  
+</div>
+<!--adimn-->
+<div id="adminPanel" style="display:none;">
+  <h2>Admin Panel</h2>
+
+  <h3>Bookings</h3>
+  <div id="adminBookings"></div>
+  <button id="loadMore">Load more</button>
+
+  <h3>Users</h3>
+<input id="userSearch" placeholder="Search by"/>
+ <div id="users"></div>
+</div>
+
+<div id="app" style="display:none;">
+
+<button id="logoutBtn">Logout</button>
+  <!-- content  -->
+
+<h2>Calendar Booking</h2>
+<button id="prevMonth"><</button>
+<span id="currentMonthLabel"></span>
+<button id="nextMonth">></button>
+<div class="calendar" id="calendar"></div>
+<div id="modal" style="display:none; position:fixed; top:20%; left:50%; transform:translateX(-50%); background:white; padding:20px; border:1px solid black;">
+  <h3 id="modalDate"></h3>
+  <div id="slots"></div>
+  <button id="closeBtn">Close</button>
+</div>
+
+<div id="myBookings"><h2>My Bookings</h2> </div>
+
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
